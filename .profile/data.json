@@ -1,7 +1,7 @@
 {
- "key": "9cef353a",
+ "key": "5d1ad049",
  "stars": 3,
- "contributions": 160,
+ "contributions": 192,
  "repos": 5,
  "followers": 1,
  "languages": [
@@ -11,15 +11,15 @@
   ],
   [
    "Lua",
-   492713
+   590454
   ],
   [
    "JavaScript",
-   379365
+   408564
   ],
   [
    "Python",
-   88619
+   91654
   ],
   [
    "Go",
@@ -103,7 +103,7 @@
   ],
   [
    {
-    "c": 12,
+    "c": 44,
     "day": 27,
     "today": true
    },
@@ -127,7 +127,7 @@
    "text": "Клиент VLESS и Trojan для роутера на OpenWrt",
    "fork": false,
    "stars": 2,
-   "language": "Shell",
+   "language": "Lua",
    "topics": []
   },
   {
